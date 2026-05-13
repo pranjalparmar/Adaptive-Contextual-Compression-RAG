@@ -1,6 +1,6 @@
 # ACC-RAG
 
-ACC-RAG is a simple Streamlit-based RAG app for asking questions over uploaded documents. It is inspired by the ACC-RAG paper, which proposes adaptive context compression to keep only the most useful information for answering a query efficiently.[1]
+ACC-RAG is a simple Streamlit-based RAG app for asking questions over uploaded documents. It is inspired by the ACC-RAG paper, which proposes adaptive context compression to keep only the most useful information for answering a query efficiently.
 
 ## Features
 
@@ -14,7 +14,7 @@ ACC-RAG is a simple Streamlit-based RAG app for asking questions over uploaded d
 
 ### Chat view
 
-![ChatView](screenshots/chat1.png)
+![ChatView](screenshots/chat1.jpg)
 ![ChatView](screenshots/chat2.png)
 
 ### Sidebar and document manager
